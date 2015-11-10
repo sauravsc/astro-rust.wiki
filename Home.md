@@ -1,0 +1,1 @@
+This repository will contain highly accurate and efficient astronomical algorithms, implemented in the Rust programming language, for calculating interesting things about bodies in our solar system.
