@@ -1,3 +1,3 @@
-This repository will contain highly accurate and efficient astronomical algorithms, implemented in the Rust programming language, for calculating interesting things about bodies in our solar system.
+Astronomical algorithms, written in Rust, that calculate interesting things about bodies in our solar system.
 
 The principle reference used for this implementation is the famous book Astronomical Algorithms, Second Edition by Jean Meeus that details out several algorithms for finding useful things that are of interest in astronomy.
